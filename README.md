@@ -1,10 +1,9 @@
-### Hi, I'm Xiangyi (Nick) Zhu 👋
+### Hi, I'm Xiangyi (Nick) Zhu
 
-- 🎓 M.S. in Artificial Intelligence, Columbia University (expected Dec 2027)
-- 🎓 B.A. in Mathematics and Computer Science, New York University (2026)
-- 📍 New York City
+-  M.S. in Artificial Intelligence, Columbia University (expected Dec 2027)
+- B.A. in Mathematics and Computer Science, New York University (2026)
 
-I build LLM applications.
+I build LLM applications here.
 
 #### Some fun projects of mine
 
